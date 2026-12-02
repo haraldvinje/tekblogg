@@ -9,10 +9,10 @@ allowBuilds:
 overrides:
   # Dedupe pins: one copy across the tree, or React types and the CodeMirror
   # editor state break at runtime/compile time when two versions meet.
-  '@types/react': 19.3.0
+  '@types/react': 19.3.3
   '@types/react-dom': 19.3.0
   '@codemirror/state': 6.7.6
-  '@codemirror/view': 6.43.15
+  '@codemirror/view': 6.44.2
   # Security fixes the parent packages' own ranges don't allow yet. Same major
   # only; drop each once `pnpm audit` passes without it.
   js-yaml@<3.15.2: ^3.15.2
