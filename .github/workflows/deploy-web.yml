@@ -29,7 +29,7 @@ jobs:
         run: pnpm run verify
 
       - name: Install Vercel CLI
-        run: npm install --global vercel@latest
+        run: npm install --global vercel@68.0.0
 
       # The Vercel project's root directory is tekblogg-web; vercel build runs
       # its install there, which pnpm resolves against this workspace's lockfile.
