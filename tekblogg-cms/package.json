@@ -21,16 +21,16 @@
   ],
   "dependencies": {
     "@sanity/code-input": "7.3.17",
-    "@sanity/vision": "6.25.0",
+    "@sanity/vision": "6.26.0",
     "prop-types": "15.8.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "sanity": "6.25.0",
+    "sanity": "6.26.0",
     "styled-components": "6.7.0"
   },
   "devDependencies": {
     "@eslint/compat": "2.1.1",
-    "@sanity/cli": "8.37.0",
+    "@sanity/cli": "8.37.1",
     "@sanity/eslint-config-studio": "7.0.0",
     "eslint": "10.16.0",
     "typescript": "6.0.3"
