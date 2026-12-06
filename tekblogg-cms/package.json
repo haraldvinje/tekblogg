@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "@eslint/compat": "2.1.1",
-    "@sanity/cli": "8.37.2",
+    "@sanity/cli": "8.38.0",
     "@sanity/eslint-config-studio": "7.0.0",
     "eslint": "10.16.0",
     "typescript": "6.0.3"
