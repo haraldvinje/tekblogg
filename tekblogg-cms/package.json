@@ -20,12 +20,12 @@
     "sanity"
   ],
   "dependencies": {
-    "@sanity/code-input": "7.3.17",
-    "@sanity/vision": "6.26.0",
+    "@sanity/code-input": "7.3.18",
+    "@sanity/vision": "6.27.0",
     "prop-types": "15.8.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "sanity": "6.26.0",
+    "sanity": "6.27.0",
     "styled-components": "6.7.0"
   },
   "devDependencies": {
