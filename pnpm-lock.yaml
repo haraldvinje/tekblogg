@@ -251,8 +251,8 @@ importers:
         specifier: 2.1.1
         version: 2.1.1(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1))
       '@sanity/cli':
-        specifier: 8.37.2
-        version: 8.37.2(8c6dc8b112513aa1dffd50ec7c090913)
+        specifier: 8.38.0
+        version: 8.38.0(8c6dc8b112513aa1dffd50ec7c090913)
       '@sanity/eslint-config-studio':
         specifier: 7.0.0
         version: 7.0.0(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
@@ -2734,8 +2734,8 @@ packages:
     resolution: {integrity: sha512-SB7fgxp0+8B+iLLrfnWRSopBR/l2HA0eg2vG/8wTgDdEmX+jYYG8Onx8kj1DCs4OrL/ImNnhpyAiDz+ekaU96g==}
     engines: {node: '>=22.12'}
 
-  '@sanity/cli@8.37.2':
-    resolution: {integrity: sha512-VTIhDIoC0cC0LvIHrU4gn0/+HdlFVD8D0cKTmhmdNS2lHF1SLLSlZcY/YZ+O4u3G83NttWTeqWCK7ZxMD9iemA==}
+  '@sanity/cli@8.38.0':
+    resolution: {integrity: sha512-nRa+dKAdNxeVzx90zKB9kADTCwOSrLAmP8DgP1phL1a+maIlmILZ5YlTKNOyjJoxKPJafnhSkfKf65P7o2ZHWw==}
     engines: {node: '>=22.12'}
     hasBin: true
     peerDependencies:
@@ -9547,7 +9547,7 @@ snapshots:
       - jiti
       - vite
 
-  '@sanity/cli@8.37.2(8c6dc8b112513aa1dffd50ec7c090913)':
+  '@sanity/cli@8.38.0(8c6dc8b112513aa1dffd50ec7c090913)':
     dependencies:
       '@oclif/core': 4.14.0
       '@oclif/plugin-help': 6.3.0
@@ -13355,7 +13355,7 @@ snapshots:
       '@sanity/access-ui': 6.27.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(vitest@5.1.2(@types/node@26.6.11)(jsdom@31.0.1(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))
       '@sanity/asset-utils': 2.3.0
       '@sanity/bifur-client': 3.0.1
-      '@sanity/cli': 8.37.2(8c6dc8b112513aa1dffd50ec7c090913)
+      '@sanity/cli': 8.38.0(8c6dc8b112513aa1dffd50ec7c090913)
       '@sanity/client': 8.17.0(vitest@5.1.2(@types/node@26.6.11)(jsdom@31.0.1(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))
       '@sanity/color': 3.0.9
       '@sanity/comlink': 4.0.3
