@@ -251,8 +251,8 @@ importers:
         specifier: 2.1.1
         version: 2.1.1(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1))
       '@sanity/cli':
-        specifier: 8.38.0
-        version: 8.38.0(8c6dc8b112513aa1dffd50ec7c090913)
+        specifier: 8.38.1
+        version: 8.38.1(8c6dc8b112513aa1dffd50ec7c090913)
       '@sanity/eslint-config-studio':
         specifier: 7.0.0
         version: 7.0.0(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
@@ -311,8 +311,8 @@ importers:
         specifier: 1.2.2
         version: 1.2.2
       next-sanity:
-        specifier: 13.5.1
-        version: 13.5.1(3bd20c56ddc1e57d79bac29998332fb8)
+        specifier: 13.5.2
+        version: 13.5.2(3bd20c56ddc1e57d79bac29998332fb8)
       next-themes:
         specifier: 0.4.6
         version: 0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2734,8 +2734,8 @@ packages:
     resolution: {integrity: sha512-SB7fgxp0+8B+iLLrfnWRSopBR/l2HA0eg2vG/8wTgDdEmX+jYYG8Onx8kj1DCs4OrL/ImNnhpyAiDz+ekaU96g==}
     engines: {node: '>=22.12'}
 
-  '@sanity/cli@8.38.0':
-    resolution: {integrity: sha512-nRa+dKAdNxeVzx90zKB9kADTCwOSrLAmP8DgP1phL1a+maIlmILZ5YlTKNOyjJoxKPJafnhSkfKf65P7o2ZHWw==}
+  '@sanity/cli@8.38.1':
+    resolution: {integrity: sha512-J0yTmtBSFCWTIH96/GgFqwg9Gt7uaFdMUAsqx57PqSOYUGGdsu/hxOAm0ID6BHjBMPbl4oZ+ZLUHMFKqUYt9PQ==}
     engines: {node: '>=22.12'}
     hasBin: true
     peerDependencies:
@@ -5486,15 +5486,15 @@ packages:
   next-absolute-url@1.2.2:
     resolution: {integrity: sha512-Z2+LZXQTthhw2je9u4eq8QWXxXd57a6b54x9exBfQX4Dct6YxaMjcXZWNLHd9AOlCue84EsMpdSGP7wACqUnPg==}
 
-  next-sanity@13.5.1:
-    resolution: {integrity: sha512-JMjKQQVHAHhVcJCGnzXhU85tLJ5Hh31xlTdmw05UGoiwphMp6n6JBVOfBqzyNZEH8rbGlpHsmoKp0mIoDiPtZA==}
+  next-sanity@13.5.2:
+    resolution: {integrity: sha512-ok8Wj1/lpUdEZaVyMjNahhMD/FLrBLDGN/tSL3KlzamTn2aPip3Mn04BMs2dYg7rWbG+zf1M+znI1R20hVj/TA==}
     engines: {node: '>=20.19 <22 || >=22.12'}
     peerDependencies:
       '@sanity/client': ^7.28.0 || ^8.11.0
       next: ^16.0.0-0
       react: ^19.2.3
       react-dom: ^19.2.3
-      sanity: ^5.29.0 || ^6.0.0
+      sanity: ^5.29.0 || ^6.0.0 || ^7.0.0-0
       styled-components: ^6.1
 
   next-themes@0.4.6:
@@ -9547,7 +9547,7 @@ snapshots:
       - jiti
       - vite
 
-  '@sanity/cli@8.38.0(8c6dc8b112513aa1dffd50ec7c090913)':
+  '@sanity/cli@8.38.1(8c6dc8b112513aa1dffd50ec7c090913)':
     dependencies:
       '@oclif/core': 4.14.0
       '@oclif/plugin-help': 6.3.0
@@ -9605,7 +9605,7 @@ snapshots:
       smol-toml: 1.9.1
       string-argv: 0.3.2
       string-width: 7.2.0
-      tar: 7.5.24
+      tar: 8.1.3
       tar-stream: 3.3.0(bare-buffer@3.7.4)
       tinyglobby: 0.2.17
       valibot: 1.5.0(typescript@6.0.3)
@@ -12716,7 +12716,7 @@ snapshots:
 
   next-absolute-url@1.2.2: {}
 
-  next-sanity@13.5.1(3bd20c56ddc1e57d79bac29998332fb8):
+  next-sanity@13.5.2(3bd20c56ddc1e57d79bac29998332fb8):
     dependencies:
       '@portabletext/react': 7.0.1(react@19.3.1)
       '@sanity/client': 8.17.0(vitest@5.1.2(@types/node@26.6.11)(jsdom@31.0.1(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))
@@ -13355,7 +13355,7 @@ snapshots:
       '@sanity/access-ui': 6.27.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(vitest@5.1.2(@types/node@26.6.11)(jsdom@31.0.1(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))
       '@sanity/asset-utils': 2.3.0
       '@sanity/bifur-client': 3.0.1
-      '@sanity/cli': 8.38.0(8c6dc8b112513aa1dffd50ec7c090913)
+      '@sanity/cli': 8.38.1(8c6dc8b112513aa1dffd50ec7c090913)
       '@sanity/client': 8.17.0(vitest@5.1.2(@types/node@26.6.11)(jsdom@31.0.1(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))
       '@sanity/color': 3.0.9
       '@sanity/comlink': 4.0.3
