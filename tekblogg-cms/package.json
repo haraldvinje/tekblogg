@@ -20,7 +20,7 @@
     "sanity"
   ],
   "dependencies": {
-    "@sanity/code-input": "8.0.1",
+    "@sanity/code-input": "8.0.2",
     "@sanity/vision": "7.1.0",
     "prop-types": "15.8.1",
     "react": "19.3.1",
