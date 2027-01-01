@@ -225,8 +225,8 @@ importers:
   tekblogg-cms:
     dependencies:
       '@sanity/code-input':
-        specifier: 8.0.3
-        version: 8.0.3(@babel/runtime@7.29.20)(@codemirror/autocomplete@6.20.4)(@codemirror/lint@6.9.8)(@codemirror/search@6.7.3)(@codemirror/theme-one-dark@6.1.3)(codemirror@6.0.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sanity@7.1.0(@babel/core@7.29.21(supports-color@8.1.1))(@babel/runtime@7.29.20)(@noble/hashes@2.5.1)(@rolldown/plugin-babel@0.3.2(@babel/core@7.29.21(supports-color@8.1.1))(@babel/runtime@7.29.20)(rolldown@1.6.0)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(bare-buffer@3.7.4)(jiti@2.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@8.1.1)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0(@noble/hashes@2.5.1))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))))(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+        specifier: 8.0.4
+        version: 8.0.4(@babel/runtime@7.29.20)(@codemirror/autocomplete@6.20.4)(@codemirror/lint@6.9.8)(@codemirror/search@6.7.3)(@codemirror/theme-one-dark@6.1.3)(codemirror@6.0.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sanity@7.1.0(@babel/core@7.29.21(supports-color@8.1.1))(@babel/runtime@7.29.20)(@noble/hashes@2.5.1)(@rolldown/plugin-babel@0.3.2(@babel/core@7.29.21(supports-color@8.1.1))(@babel/runtime@7.29.20)(rolldown@1.6.0)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(bare-buffer@3.7.4)(jiti@2.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@8.1.1)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0(@noble/hashes@2.5.1))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))))(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       '@sanity/vision':
         specifier: 7.1.0
         version: 7.1.0(9f7ea773d209c4a8c1cfc1aeda11eed9)
@@ -2778,8 +2778,8 @@ packages:
     resolution: {integrity: sha512-TnTpFoVOpiapDOHgEYwKcqjSB/Pp9ze3WJAX5BJ9BbXrT0bO+XtgoE8XKTszkI3rg8iZcxFPBrEvicZIi9CiHw==}
     engines: {node: '>=22.12.0'}
 
-  '@sanity/code-input@8.0.3':
-    resolution: {integrity: sha512-y//3ho4OBVzTz4EtxrmcM1+1DPY4lIeC4rEObniNJ6gxgAEiyWfj0oPk+m3l8rCkuARc4eKYId2gvF0IPvFoPA==}
+  '@sanity/code-input@8.0.4':
+    resolution: {integrity: sha512-9ZQmeRJm5qstTDzt4xwJIfMEpqmz7X83tfYKs07K+Fg2zS0mCh+SwoLHS1LEiIRS/qqXtIrbSUmpiyF7FTicqA==}
     engines: {node: '>=24.11'}
     peerDependencies:
       react: ^19.2.2
@@ -9817,7 +9817,7 @@ snapshots:
     transitivePeerDependencies:
       - vitest
 
-  '@sanity/code-input@8.0.3(@babel/runtime@7.29.20)(@codemirror/autocomplete@6.20.4)(@codemirror/lint@6.9.8)(@codemirror/search@6.7.3)(@codemirror/theme-one-dark@6.1.3)(codemirror@6.0.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sanity@7.1.0(@babel/core@7.29.21(supports-color@8.1.1))(@babel/runtime@7.29.20)(@noble/hashes@2.5.1)(@rolldown/plugin-babel@0.3.2(@babel/core@7.29.21(supports-color@8.1.1))(@babel/runtime@7.29.20)(rolldown@1.6.0)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(bare-buffer@3.7.4)(jiti@2.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@8.1.1)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0(@noble/hashes@2.5.1))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))))(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))':
+  '@sanity/code-input@8.0.4(@babel/runtime@7.29.20)(@codemirror/autocomplete@6.20.4)(@codemirror/lint@6.9.8)(@codemirror/search@6.7.3)(@codemirror/theme-one-dark@6.1.3)(codemirror@6.0.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sanity@7.1.0(@babel/core@7.29.21(supports-color@8.1.1))(@babel/runtime@7.29.20)(@noble/hashes@2.5.1)(@rolldown/plugin-babel@0.3.2(@babel/core@7.29.21(supports-color@8.1.1))(@babel/runtime@7.29.20)(rolldown@1.6.0)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(bare-buffer@3.7.4)(jiti@2.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@8.1.1)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0(@noble/hashes@2.5.1))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))))(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))':
     dependencies:
       '@codemirror/lang-html': 6.4.12
       '@codemirror/lang-java': 6.0.3
